@@ -1,0 +1,60 @@
+* {
+    box-sizing:border-box;
+}
+
+img {
+    max-width:100%;
+}
+
+body {
+    margin: 0;
+    background-image: url(assets/pillowparadise-background-4.png);
+    background-size: auto;
+    background-repeat: auto;
+}
+
+html, body {
+     cursor: url("assets/pointer-1.png") auto;
+}
+
+/* a { */
+    cursor: url("assets/clicker-1.png") 0, 0, pointer;
+
+}
+
+
+
+.logo {
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* pixel border box */
+.game-container {
+    background-image: url(assets/medium-homepage-bg.png);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 50px;
+    width: 600px;
+    height: 420px;
+    justify-content: center;
+
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}
+
+/* entire webpage */
+.container {
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+
+}
+
+
