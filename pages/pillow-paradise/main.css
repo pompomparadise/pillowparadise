@@ -12,23 +12,129 @@ body {
     background-image: url(assets/pillowparadise-background-4.png);
     background-size: auto;
     background-repeat: auto;
-    cursor: url("assets/pillowcursor-1.png") 10 10, pointer;
+    cursor: url("assets/pillowcursor-1.png") 10 10, default;
 
 }
+
+/* entire webpage */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding-left: 150px;
+}
+
+a {
+    cursor: url("assets/pillowcursor-2.png") 10 10, pointer;
+}
+
+.sidebar {
+    /* background-color: aqua; */
+    /* width: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 80px;
+    position: absolute;
+    top: 150px;
+    left: 150px;
+    flex-wrap: wrap; */
+
+    width: 150px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-button {
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 15%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+
+border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}    
+
+
+.logo {
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* pixel border box */
+.game-container {
+   background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 5%;
+    background-image: url(assets/medium-homepage-bg.png);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 600px;
+    width: 100%;
+    height: 420px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+   margin-top: -100px;;
+
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}
+
+.right-ads {
+    /* background: aqua; */
+    display: flex;
+    width: 300px; /* trimmed from 300px so all three fit comfortably on medium screens */
+    height: 600px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.ad-1, .ad-2 {
+    width: 100%;
+    padding: 100px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.3);
+        border-radius: 5%;
+
+
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}
+
+
 
 .welcome-gif {
     position: fixed;
     z-index: 9999;
     height: 100vh;
     width: 100vw;
-    margin: 0;
-    padding: 0;
+    top: 0;
     display: flex;
     justify-content: center;
     align-items: top;
     object-fit: fill;
     opacity: 0;
     animation: fade 9s ease-out;
+    pointer-events: none;
 }
 
 @keyframes fade {
@@ -43,58 +149,9 @@ body {
   }
   100% {
     opacity: 0;
+    visibility: hidden;
+    z-index: -1;
+    display: none;
   }
 }
-
-
-.sidebar {
-    background-color: aqua;
-    width: 15%;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.button1 {
-    background-color: blue;
-    height: 5%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-
-.logo {
-    position: absolute;
-    align-items: center;
-    justify-content: center;
-}
-
-
-/* pixel border box */
-.game-container {
-    background-image: url(assets/medium-homepage-bg.png);
-    background-position: center;
-    background-size: auto;
-    background-repeat: no-repeat;
-    display: flex;
-    margin-top: 50px;
-    width: 600px;
-    height: 420px;
-    justify-content: center;
-
-    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
-    border-width:  14px;
-    border-style:  solid;
-}
-
-/* entire webpage */
-.container {
-
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-
-}
-
 
