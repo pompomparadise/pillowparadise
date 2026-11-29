@@ -8,20 +8,60 @@ img {
 
 body {
     margin: 0;
+    padding: 0;
     background-image: url(assets/pillowparadise-background-4.png);
     background-size: auto;
     background-repeat: auto;
-}
-
-html, body {
-     cursor: url("assets/pointer-1.png") auto;
-}
-
-/* a { */
-    cursor: url("assets/clicker-1.png") 0, 0, pointer;
+    cursor: url("assets/pillowcursor-1.png") 10 10, pointer;
 
 }
 
+.welcome-gif {
+    position: fixed;
+    z-index: 9999;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    object-fit: fill;
+    opacity: 0;
+    animation: fade 9s ease-out;
+}
+
+@keyframes fade {
+    0% {
+    opacity: 1;
+    }
+  50% {
+    opacity: 0.8;
+  }
+  75% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+
+.sidebar {
+    background-color: aqua;
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.button1 {
+    background-color: blue;
+    height: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 
 .logo {
