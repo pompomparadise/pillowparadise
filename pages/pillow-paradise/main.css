@@ -12,14 +12,23 @@ body {
     background-image: url(assets/pillowparadise-background-4.png);
     background-size: auto;
     background-repeat: auto;
-    cursor: url("assets/pillowcursor-1.png") 10 10, default;
+    cursor: url("assets/pillowcursor-1.png") 16 16, default;
     overflow-x: hidden;
-    font-family: "Hoss Round", sans-serif;
+    font-family: hoss-round, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html,body {
+        overscroll-behavior: none;
+
 }
 
 .bold {
-    font-family: "Hoss Round", sans-serif;
-    font-weight: bold;
+    font-family: hoss-round, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    color: rgb(211, 87, 254);
 }
 
 /* entire webpage */
@@ -37,8 +46,17 @@ body {
     padding: 40px 24px;
 }
 
+
+marquee {
+    position: sticky;
+    height: 30px;
+    width: 100px;
+}
+
 a {
-    cursor: url("assets/pillowcursor-2.png") 10 10, pointer;
+    cursor: url("assets/pillowcursor-2.png") 16 16, pointer;
+    color: rgb(211, 87, 254);
+
 }
 
 .sidebar {
@@ -56,7 +74,7 @@ a {
     width: 150px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 15px;
     flex-shrink: 0;
     margin-left: 180px;
     margin-top: 120px;
@@ -65,7 +83,7 @@ a {
 }
 
 .sidebar-button {
-    background-color: rgba(255, 255, 255, 0.4);
+    background-color: rgba(255, 255, 255, 0.6);
     border-radius: 15%;
     height: 10%;
     display: flex;
@@ -79,6 +97,8 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     border-style:  solid;
 }    
 
+.sidebar-button:hover {
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);}
 
 .logo {
     position: absolute;
@@ -138,6 +158,12 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 
 .footer {
     margin-top: 250px;
+    font-size: 12px;
+    text-align: center;
+    padding-top: 25px;
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-image-width: 20px 0 0 0 ;
+    border-style:  solid;
 }
 
 .right-ads {
