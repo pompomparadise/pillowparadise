@@ -1,0 +1,199 @@
+* {
+    box-sizing:border-box;
+}
+
+img {
+    max-width:100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(../../assets/pillowparadise-background-4.png);
+    background-size: auto;
+    background-repeat: auto;
+    cursor: url("../../assets/pillowcursor-1.png") 16 16, default;
+    overflow-x: hidden;
+    font-family: hoss-round, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html,body {
+    overscroll-behavior: none;
+
+}
+
+.bold {
+    font-family: hoss-round, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    color: rgb(211, 87, 254);
+}
+
+/* entire webpage */
+.container {
+    min-height: 100vh;
+    width:100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    /* before center aligned */
+    justify-content: center;
+    /* gap: 40px;
+    padding-left: 150px; */
+    gap: 40px;
+    padding: 40px 24px;
+}
+
+
+marquee {
+    position: sticky;
+    height: 30px;
+    width: 100px;
+}
+
+a {
+    cursor: url("../../assets/pillowcursor-2.png") 16 16, pointer;
+    color: rgb(211, 87, 254);
+
+}
+
+.sidebar {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-shrink: 0;
+    margin-left: 180px;
+    margin-top: 120px;
+    font-weight: bold;
+}
+
+.sidebar-button {
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 15%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+
+border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}    
+
+.sidebar-button:hover {
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+}
+
+.logo {
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.center-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    flex: 0 1 600px;
+    max-width: 100%;
+    min-width: 0;
+    flex-shrink: 0;
+
+}
+
+
+.description {
+    width: 100%;
+    max-width: 600px;
+    margin: 0;
+    padding: 12px 16px;
+    text-align: justify;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    margin-top: -20px;
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+}
+
+.rules {
+    width: 100%;
+    max-width: 600px;
+    margin: 0;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+}
+
+.footer {
+    font-size: 12px;
+    text-align: center;
+    padding-top: 25px;
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-image-width: 20px 0 0 0 ;
+    border-style:  solid;
+}
+
+.bottom {
+    gap: 10px;
+    margin-top: 350px;
+}
+
+.right-ads {
+    /* background: aqua; */
+    display: flex;
+    width: 300px;
+    height: 550px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ad-1 {
+    width: 100%;
+    height: 120px;
+    padding: 110px;
+    justify-content: flex-end;
+    align-items: flex-end;
+    background-color: rgba(255, 255, 255, 0.3);
+        border-radius: 5%;
+    background-image: url("../../assets/ad-1.png");
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+
+
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}
+
+.ad-2 {
+    width: 100%;
+    height: 120px;
+    padding: 110px;
+    justify-content: flex-end;
+    align-items: flex-end;
+    background-color: rgba(255, 255, 255, 0.3);
+        border-radius: 5%;
+    box-shadow: 10px;
+    background-image: url("../../assets/ad-2.png");
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+
+
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}
+
+

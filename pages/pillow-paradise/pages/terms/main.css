@@ -131,6 +131,15 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
 }
 
+.small-print {
+    width: 100%;
+    max-width: 600px;
+    margin: 0;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 10px;
+}
+
 .footer {
     font-size: 12px;
     text-align: center;
