@@ -146,12 +146,12 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 }
 
 .playbutton {
-    background-image: url(assets/play-button.png);
+    /* background-image: url(assets/play-button.png); */
     position: absolute;
     text-align: center;
     height: 120px;
     width: 200px;
-    background-repeat: no-repeat;
+    /* background-repeat: no-repeat; */
     top: 400px;
 }
 

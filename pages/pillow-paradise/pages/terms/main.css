@@ -9,10 +9,10 @@ img {
 body {
     margin: 0;
     padding: 0;
-    background-image: url(assets/pillowparadise-background-4.png);
+    background-image: url(../../assets/pillowparadise-background-4.png);
     background-size: auto;
     background-repeat: auto;
-    cursor: url("assets/pillowcursor-1.png") 16 16, default;
+    cursor: url("../../assets/pillowcursor-1.png") 16 16, default;
     overflow-x: hidden;
     font-family: hoss-round, sans-serif;
     font-weight: 400;
@@ -20,7 +20,7 @@ body {
 }
 
 html,body {
-        overscroll-behavior: none;
+    overscroll-behavior: none;
 
 }
 
@@ -54,23 +54,12 @@ marquee {
 }
 
 a {
-    cursor: url("assets/pillowcursor-2.png") 16 16, pointer;
+    cursor: url("../../assets/pillowcursor-2.png") 16 16, pointer;
     color: rgb(211, 87, 254);
 
 }
 
 .sidebar {
-    /* background-color: aqua; */
-    /* width: 150px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-left: 80px;
-    position: absolute;
-    top: 150px;
-    left: 150px;
-    flex-wrap: wrap; */
-
     width: 150px;
     display: flex;
     flex-direction: column;
@@ -79,7 +68,6 @@ a {
     margin-left: 180px;
     margin-top: 120px;
     font-weight: bold;
-
 }
 
 .sidebar-button {
@@ -98,7 +86,8 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 }    
 
 .sidebar-button:hover {
-    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);}
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+}
 
 .logo {
     position: absolute;
@@ -111,50 +100,36 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 116px;
     gap: 12px;
     flex: 0 1 600px;
     max-width: 100%;
     min-width: 0;
-        flex-shrink: 0;
+    flex-shrink: 0;
 
 }
 
-/* pixel border box */
-.game-container {
-   background-color: rgba(255, 255, 255, 0.3);
-    border-radius: 2%;
-    background-image: url(assets/medium-homepage-bg.png);
-    background-position: center;
-    background-size: auto;
-    background-repeat: no-repeat;
-    display: flex;
-    width: 100%;
-    /* old width --> 600px */
-    max-width: 600px;
-    /* old max-width --> 100% */
-    height: 420px;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    margin-top: -100px;
-    
-
-    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
-    border-width:  14px;
-    border-style:  solid;
-}
 
 .description {
     width: 100%;
     max-width: 600px;
     margin: 0;
     padding: 12px 16px;
-    text-align: center;
+    text-align: justify;
     background-color: rgba(255, 255, 255, 0.7);
     border-radius: 10px;
     margin-top: -20px;
-    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);}
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+}
+
+.rules {
+    width: 100%;
+    max-width: 600px;
+    margin: 0;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+}
 
 .footer {
     font-size: 12px;
@@ -190,7 +165,7 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     align-items: flex-end;
     background-color: rgba(255, 255, 255, 0.3);
         border-radius: 5%;
-    background-image: url("assets/ad-1.png");
+    background-image: url("../../assets/ad-1.png");
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
@@ -210,7 +185,7 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     background-color: rgba(255, 255, 255, 0.3);
         border-radius: 5%;
     box-shadow: 10px;
-    background-image: url("assets/ad-2.png");
+    background-image: url("../../assets/ad-2.png");
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
@@ -221,37 +196,4 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     border-style:  solid;
 }
 
-
-.welcome-gif {
-    position: fixed;
-    z-index: 9999;
-    height: 100vh;
-    width: 100vw;
-    top: 0;
-    display: flex;
-    justify-content: center;
-    align-items: top;
-    object-fit: fill;
-    opacity: 0;
-    animation: fade 9s ease-out;
-    pointer-events: none;
-}
-
-@keyframes fade {
-    0% {
-    opacity: 1;
-    }
-  50% {
-    opacity: 0.8;
-  }
-  75% {
-    opacity: 0.25;
-  }
-  100% {
-    opacity: 0;
-    visibility: hidden;
-    z-index: -1;
-    display: none;
-  }
-}
 
