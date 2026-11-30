@@ -76,7 +76,7 @@ a {
     flex-direction: column;
     gap: 15px;
     flex-shrink: 0;
-    margin-left: 180px;
+    margin-left: 150px;
     margin-top: 120px;
     font-weight: bold;
 
@@ -145,6 +145,24 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     border-style:  solid;
 }
 
+.playbutton {
+    background-image: url(assets/play-button.png);
+    position: absolute;
+    text-align: center;
+    height: 120px;
+    width: 200px;
+    background-repeat: no-repeat;
+    top: 400px;
+}
+
+.playbutton:hover {
+    cursor: url("assets/pillowcursor-2.png") 16 16, pointer;
+    border-radius: 15%;
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+
 .description {
     width: 100%;
     max-width: 600px;
@@ -210,7 +228,7 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     background-color: rgba(255, 255, 255, 0.3);
         border-radius: 5%;
     box-shadow: 10px;
-    background-image: url("assets/Artboard\ 2.png");
+    background-image: url("assets/ad-2.png");
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
