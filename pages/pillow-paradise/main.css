@@ -13,7 +13,13 @@ body {
     background-size: auto;
     background-repeat: auto;
     cursor: url("assets/pillowcursor-1.png") 10 10, default;
+    overflow-x: hidden;
+    font-family: "Hoss Round", sans-serif;
+}
 
+.bold {
+    font-family: "Hoss Round", sans-serif;
+    font-weight: bold;
 }
 
 /* entire webpage */
@@ -22,10 +28,13 @@ body {
     width:100%;
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items: flex-start;
+    /* before center aligned */
     justify-content: center;
+    /* gap: 40px;
+    padding-left: 150px; */
     gap: 40px;
-    padding-left: 150px;
+    padding: 40px 24px;
 }
 
 a {
@@ -45,10 +54,14 @@ a {
     flex-wrap: wrap; */
 
     width: 150px;
-    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     gap: 10px;
+    flex-shrink: 0;
+    margin-left: 180px;
+    margin-top: 120px;
+    font-weight: bold;
+
 }
 
 .sidebar-button {
@@ -74,26 +87,57 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 }
 
 
+.center-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 116px;
+    gap: 12px;
+    flex: 0 1 600px;
+    max-width: 100%;
+    min-width: 0;
+        flex-shrink: 0;
+
+}
+
 /* pixel border box */
 .game-container {
    background-color: rgba(255, 255, 255, 0.3);
-    border-radius: 5%;
+    border-radius: 2%;
     background-image: url(assets/medium-homepage-bg.png);
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
     display: flex;
-    width: 600px;
-    max-width: 100%;
+    width: 100%;
+    /* old width --> 600px */
+    max-width: 600px;
+    /* old max-width --> 100% */
     height: 420px;
     justify-content: center;
     align-items: center;
     flex-direction: row;
-   margin-top: -100px;;
+    margin-top: -100px;
+    
 
     border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
     border-width:  14px;
     border-style:  solid;
+}
+
+.description {
+    width: 100%;
+    max-width: 600px;
+    margin: 0;
+    padding: 12px 16px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    margin-top: -20px;
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);}
+
+.footer {
+    margin-top: 250px;
 }
 
 .right-ads {
@@ -117,7 +161,7 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     background-color: rgba(255, 255, 255, 0.3);
         border-radius: 5%;
     box-shadow: 10px;
-    background-image: url("assets/Artboard\ 2.png");
+    background-image: url("assets/test-ad-1.png");
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
