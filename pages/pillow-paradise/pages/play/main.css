@@ -77,9 +77,19 @@ a {
     gap: 15px;
     flex-shrink: 0;
     margin-left: 150px;
-    margin-top: 120px;
+    margin-top: 20px;
     font-weight: bold;
 
+}
+
+#logo {
+    /* background: aqua; */
+    display: flex;
+    position: relative;
+    justify-content: center;
+    height: 84px;
+    margin-top: 0;
+    padding: none;
 }
 
 .sidebar-button {
@@ -100,11 +110,7 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 .sidebar-button:hover {
     box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);}
 
-.logo {
-    position: absolute;
-    align-items: center;
-    justify-content: center;
-}
+
 
 
 .center-column {

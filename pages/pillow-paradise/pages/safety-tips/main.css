@@ -66,8 +66,17 @@ a {
     gap: 15px;
     flex-shrink: 0;
     margin-left: 150px;
-    margin-top: 120px;
+    margin-top: 20px;
     font-weight: bold;
+}
+
+#logo {
+    /* background: aqua; */
+    display: flex;
+    position: relative;
+    justify-content: center;
+    height: 84px;
+    padding: none;
 }
 
 .sidebar-button {

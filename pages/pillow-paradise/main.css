@@ -48,9 +48,26 @@ html,body {
 
 
 marquee {
-    position: sticky;
+    position: fixed;
     height: 30px;
-    width: 100px;
+    width: 100%;
+    white-space: nowrap;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin: 0 auto;
+    top:0;
+    /* color: rgb(211, 87, 254); */
+    background-color: rgba(255, 255, 255, 0.7);
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    cursor: url("assets/pillowcursor-2.png") 16 16, pointer;
+}
+
+marquee a {
+    color: black;
+    
 }
 
 a {
@@ -77,9 +94,18 @@ a {
     gap: 15px;
     flex-shrink: 0;
     margin-left: 150px;
-    margin-top: 120px;
     font-weight: bold;
 
+}
+
+#logo {
+    /* background: aqua; */
+    display: flex;
+    position: relative;
+    justify-content: center;
+    height: 84px;
+    margin-top: 20px;
+    padding: none;
 }
 
 .sidebar-button {
@@ -100,12 +126,6 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 .sidebar-button:hover {
     box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);}
 
-.logo {
-    position: absolute;
-    align-items: center;
-    justify-content: center;
-}
-
 
 .center-column {
     display: flex;
@@ -123,8 +143,8 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 /* pixel border box */
 .game-container {
    background-color: rgba(255, 255, 255, 0.3);
-    border-radius: 2%;
-    background-image: url(assets/medium-homepage-bg.png);
+    border-radius: 5%;
+    background-image: url(assets/homepage-play-transparent.png);
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
