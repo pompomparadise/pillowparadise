@@ -144,10 +144,11 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 /* pixel border box */
 .game-container {
    background-color: rgba(255, 255, 255, 0.3);
-    border-radius: 5%;
-    background-image: url(assets/homepage-play-transparent.png);
+    border-radius: 2%;
+    background-image: url(assets/homepage-play-banner-2.png);
     background-position: center;
-    background-size: auto;
+    background-size:cover;
+    background-origin: border-box;
     background-repeat: no-repeat;
     display: flex;
     width: 100%;
