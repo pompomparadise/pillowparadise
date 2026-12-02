@@ -49,6 +49,7 @@ html,body {
 
 marquee {
     position: fixed;
+    z-index: 1;
     height: 30px;
     width: 100%;
     white-space: nowrap;
@@ -220,6 +221,7 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     gap: 20px;
 }
 
+
 .ad-1 {
     width: 100%;
     height: 120px;
@@ -237,6 +239,25 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
     border-width:  14px;
     border-style:  solid;
+}
+
+
+.tooltip {
+    visibility: hidden;
+    width: 160px;
+    height: 20px;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: black;
+    font-size: 12px;
+    text-align:center;
+    position: absolute;
+    z-index: 1;
+    cursor: url("assets/pillowcursor-2.png") 16 16, pointer;
+}
+
+.ad-1:hover .tooltip {
+  visibility: visible;
+    cursor: url("assets/pillowcursor-2.png") 16 16, pointer;
 }
 
 .ad-2 {
@@ -259,6 +280,10 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     border-style:  solid;
 }
 
+.ad-2:hover .tooltip {
+  visibility: visible;
+    cursor: url("assets/pillowcursor-2.png") 16 16, pointer;
+}
 
 .welcome-gif {
     position: fixed;
