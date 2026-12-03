@@ -108,9 +108,8 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 }    
 
 .sidebar-button:hover {
-    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);}
-
-
+    box-shadow: 0 0 14px 7px rgba(255, 255, 255, 0.86);
+}
 
 
 .center-column {
@@ -122,23 +121,167 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     flex: 0 1 600px;
     max-width: 100%;
     min-width: 0;
-        flex-shrink: 0;
+    flex-shrink: 0;
+
+}
+label :is(p, a) {
+    font-size: 12px;
+}
+
+input[type=submit], select {
+    border-radius: 45%;
+    background-color: rgb(211, 87, 254);
+    color: white;
+    border-color: rgb(211, 87, 254);
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+/* actual textboxes */
+input[type=text], select {
+  width: 100%;
+  display: block;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 15%;
+  box-sizing: border-box;
+  margin-bottom: 5px;
+  /* background:pink; */
+
+  border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}
+
+/* flex box for input */
+.user-input {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    gap: 30px;
+    /* background: aqua; */
+    margin-top: 220px;
+    margin-left: 200px;
+
+    animation: revealForm 8s ease forwards;
+}
+
+@keyframes revealForm {
+  0% {
+    opacity: 0;
+    pointer-events: none;
+    
+  }
+  100% {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* textbox with outside padding and submit button */
+.user-input label{
+    display: block;
+    width: 190px;
+    margin-bottom: 20px;
+    /* background: red; */
 
 }
 
+
+
+
+
+.loading-screen {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(assets/loading-screen-text.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-origin: border-box;
+    
+}
+
+.loading-screen::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: url(assets/login-page-final.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0;
+    animation: changeBackground 4s ease forwards;
+}
+
+@keyframes changeBackground {
+    0% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.load-wheel {
+  --color-1: #fff;
+  --size: 1px;
+
+  width: calc(48 * var(--size));
+  height: calc(48 * var(--size));
+  border-radius: 50%;
+  display: inline-block;
+  border-top: calc(3 * var(--size)) solid var(--color-1);
+  border-right: calc(3 * var(--size)) solid transparent;
+  box-sizing: border-box;
+  animation:
+        spin 1s linear infinite,
+        disappear 1s ease forwards 2s;
+  /* animation: rotation 0.8s linear infinite; */
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes disappear {
+    0% {
+        opacity: 1;
+        visibility: visible;
+    }
+    100% {
+        opacity:0;
+        visibility: hidden;
+    }
+}
+
+
 /* pixel border box */
 .game-container {
-   background-color: rgba(255, 255, 255, 0.3);
     border-radius: 2%;
-    background-image: url(../assets/medium-homepage-bg.png);
+    /* background-image: url(assets/login-page.png); */
     background-position: center;
-    background-size: auto;
+    background-size: cover;
+    background-origin: border-box;
     background-repeat: no-repeat;
+    background-clip: border-box;
     display: flex;
     width: 100%;
-    /* old width --> 600px */
     max-width: 600px;
-    /* old max-width --> 100% */
     height: 420px;
     justify-content: center;
     align-items: center;
@@ -228,36 +371,4 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 }
 
 
-.welcome-gif {
-    position: fixed;
-    z-index: 9999;
-    height: 100vh;
-    width: 100vw;
-    top: 0;
-    display: flex;
-    justify-content: center;
-    align-items: top;
-    object-fit: fill;
-    opacity: 0;
-    animation: fade 9s ease-out;
-    pointer-events: none;
-}
-
-@keyframes fade {
-    0% {
-    opacity: 1;
-    }
-  50% {
-    opacity: 0.8;
-  }
-  75% {
-    opacity: 0.25;
-  }
-  100% {
-    opacity: 0;
-    visibility: hidden;
-    z-index: -1;
-    display: none;
-  }
-}
 
