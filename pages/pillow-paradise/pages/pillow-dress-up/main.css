@@ -46,6 +46,7 @@ html,body {
 
 #ribbedcushion {
     height: 200px;
+    position: relative;
 }
 
 #my-light {
