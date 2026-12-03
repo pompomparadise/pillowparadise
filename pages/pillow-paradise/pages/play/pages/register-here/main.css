@@ -9,10 +9,10 @@ img {
 body {
     margin: 0;
     padding: 0;
-    background-image: url(../../assets/pillowparadise-background-4.png);
+    background-image: url(../../../../assets/pillowparadise-background-4.png);
     background-size: auto;
     background-repeat: auto;
-    cursor: url("../../assets/pillowcursor-1.png") 16 16, default;
+    cursor: url("../../../../assets/pillowcursor-1.png") 16 16, default;
     overflow-x: hidden;
     font-family: hoss-round, sans-serif;
     font-weight: 400;
@@ -20,7 +20,7 @@ body {
 }
 
 html,body {
-        overscroll-behavior: none;
+    overscroll-behavior: none;
 
 }
 
@@ -47,30 +47,14 @@ html,body {
 }
 
 
-marquee {
-    position: sticky;
-    height: 30px;
-    width: 100px;
-}
 
 a {
-    cursor: url("../../assets/pillowcursor-2.png") 16 16, pointer;
+    cursor: url("../../../../assets/pillowcursor-2.png") 16 16, pointer;
     color: rgb(211, 87, 254);
 
 }
 
 .sidebar {
-    /* background-color: aqua; */
-    /* width: 150px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-left: 80px;
-    position: absolute;
-    top: 150px;
-    left: 150px;
-    flex-wrap: wrap; */
-
     width: 150px;
     display: flex;
     flex-direction: column;
@@ -79,7 +63,6 @@ a {
     margin-left: 150px;
     margin-top: 20px;
     font-weight: bold;
-
 }
 
 #logo {
@@ -122,10 +105,6 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     max-width: 100%;
     min-width: 0;
     flex-shrink: 0;
-
-}
-label :is(p, a) {
-    font-size: 12px;
 }
 
 input[type=submit], select {
@@ -153,15 +132,34 @@ input[type=text], select {
     border-style:  solid;
 }
 
+
+input[type=password], select {
+    width: 100%;
+  display: block;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 15%;
+  box-sizing: border-box;
+  margin-bottom: 5px;
+  /* background:pink; */
+
+  border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAABTElEQVR4AezUwWpDQQxD0bb//8/pJieL+zAJJJQx9G2ELc2MpZj8fA3fbfgqH2SX9qvnqlOPgxKcgpdBRfE9fHg4yC5tengR3Bv4BnQZtIJT6segnNyNfXfA8nT61avx9FCfDk78Y1DCU/GHM05OGdQ85tuT6CkJPptjb6J2otidwetPieDp4dTH9749idaZushp+3U+1T033UdXfk+iUwKn9fck2l1QF+3Op5J2X99Rl9+TaBPipFjdp+q+o+79exOtk1Pq/0Q//UvsTdT/WPD26YTc13fUeLgnUf9bnKiLeA7fRff1HXX5PYm+m8xfnd+TaHdBXezu4F9NlB5O9038nkSbCKfFOsXr9x41nh5OfbzzcG+iHJyGexK1E3bmlCTNY749iUrQ5Jzow/J0+nRFPD3Ur37i9yXKGaecFfGw/FTTw2c688A1if4CAAD//8nmTJAAAAAGSURBVAMAb1HgG2xC8rwAAAAASUVORK5CYII=") 14 /  14px / 0 round;
+    border-width:  14px;
+    border-style:  solid;
+}
+
 /* flex box for input */
-.user-input {
+.questionaire {
     display: flex;
+    height: 420px;
     flex-direction: column;
     position: absolute;
+    padding-top: 20px;
+    overflow-y: auto;
     gap: 30px;
     /* background: aqua; */
-    margin-top: 220px;
-    margin-left: 200px;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px 24px;
 
     animation: revealForm 8s ease forwards;
 }
@@ -182,15 +180,6 @@ input[type=text], select {
   }
 }
 
-/* textbox with outside padding and submit button */
-.user-input label{
-    display: block;
-    width: 190px;
-    margin-bottom: 20px;
-    /* background: red; */
-
-}
-
 
 
 
@@ -203,7 +192,7 @@ input[type=text], select {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url(assets/loading-screen-text.png);
+    background-image: url(../../../play/assets/loading-screen-text.png);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -216,7 +205,7 @@ input[type=text], select {
     position: absolute;
     inset: 0;
     z-index: 0;
-    background-image: url(assets/login-page-final.png);
+    background-image: url(../login-error/assets/error-blank-final.png);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -343,7 +332,7 @@ input[type=text], select {
     align-items: flex-end;
     background-color: rgba(255, 255, 255, 0.3);
         border-radius: 5%;
-    background-image: url("../../assets/ad-1.png");
+    background-image: url("../../../../assets/ad-1.png");
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
@@ -363,7 +352,7 @@ input[type=text], select {
     background-color: rgba(255, 255, 255, 0.3);
         border-radius: 5%;
     box-shadow: 10px;
-    background-image: url("../../assets/ad-2.png");
+    background-image: url("../../../../assets/ad-2.png");
     background-position: center;
     background-size: auto;
     background-repeat: no-repeat;
