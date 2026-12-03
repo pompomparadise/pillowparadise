@@ -9,10 +9,10 @@ img {
 body {
     margin: 0;
     padding: 0;
-    background-image: url(../../assets/pillowparadise-background-4.png);
+    background-image: url(../../../../assets/pillowparadise-background-4.png);
     background-size: auto;
     background-repeat: auto;
-    cursor: url("../../assets/pillowcursor-1.png") 16 16, default;
+    cursor: url("../../../../assets/pillowcursor-1.png") 16 16, default;
     overflow-x: hidden;
     font-family: hoss-round, sans-serif;
     font-weight: 400;
@@ -20,7 +20,7 @@ body {
 }
 
 html,body {
-        overscroll-behavior: none;
+    overscroll-behavior: none;
 
 }
 
@@ -54,23 +54,12 @@ marquee {
 }
 
 a {
-    cursor: url("../../assets/pillowcursor-2.png") 16 16, pointer;
+    cursor: url("../../../../assets/pillowcursor-2.png") 16 16, pointer;
     color: rgb(211, 87, 254);
 
 }
 
 .sidebar {
-    /* background-color: aqua; */
-    /* width: 150px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-left: 80px;
-    position: absolute;
-    top: 150px;
-    left: 150px;
-    flex-wrap: wrap; */
-
     width: 150px;
     display: flex;
     flex-direction: column;
@@ -79,7 +68,6 @@ a {
     margin-left: 150px;
     margin-top: 20px;
     font-weight: bold;
-
 }
 
 #logo {
@@ -125,6 +113,42 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
 
 }
 
+
+/* flex box for input */
+.user-input {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    gap: 30px;
+    /* background: aqua; */
+    margin-top: 220px;
+    margin-left: 200px;
+
+    animation: revealForm 8s ease forwards;
+}
+
+@keyframes revealForm {
+  0% {
+    opacity: 0;
+    pointer-events: none;
+
+  }
+  20% {
+    opacity: 0;
+    pointer-events: none;
+  }
+  100% {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* textbox with outside padding and submit button */
+
+
+
+
+
 .loading-screen {
     position: relative;
     width: 100%;
@@ -133,11 +157,12 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url(assets/loading-screen-final.png);
+    background-image: url(../../assets/loading-screen-text.png);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
     background-origin: border-box;
+    
 }
 
 .loading-screen::before {
@@ -145,7 +170,7 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     position: absolute;
     inset: 0;
     z-index: 0;
-    background-image: url(assets/login-page.png);
+    background-image: url(../../../play/pages/login-error/assets/error-blank-final.png);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -202,6 +227,31 @@ border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAA
     }
 }
 
+.error-msg {
+    background: rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    /* background: aqua; */
+    justify-content: center;
+    align-items: center;
+    border-radius: 5%;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 120px;
+    width: 45%;
+    padding-top: 0;
+    
+
+    animation: revealForm 8s ease forwards;
+
+}
+
+.error-msg h3 {
+    font-size: 30px;
+    margin-top:10px;
+    margin-bottom: 10px;
+}
 
 /* pixel border box */
 .game-container {

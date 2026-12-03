@@ -139,7 +139,7 @@ input[type=submit], select {
 }
 
 /* actual textboxes */
-input[type=text], select {
+input[type=text],[type=password], select {
   width: 100%;
   display: block;
   background-color: rgba(255, 255, 255, 0.6);
@@ -152,6 +152,7 @@ input[type=text], select {
     border-width:  14px;
     border-style:  solid;
 }
+
 
 /* flex box for input */
 .user-input {
@@ -170,7 +171,11 @@ input[type=text], select {
   0% {
     opacity: 0;
     pointer-events: none;
-    
+
+  }
+  20% {
+    opacity: 0;
+    pointer-events: none;
   }
   100% {
     opacity: 1;
